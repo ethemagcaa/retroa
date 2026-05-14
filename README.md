@@ -140,3 +140,8 @@ The AI service (`server/services/aiService.js`) is designed to be easily swapped
 ## License
 
 MIT
+
+N8N:
+<img width="1600" height="742" alt="n8nson" src="https://github.com/user-attachments/assets/ea676b2e-73e6-4883-8884-744977cc9f6d" />
+
+
